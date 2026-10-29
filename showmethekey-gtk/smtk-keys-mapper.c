@@ -975,10 +975,21 @@ static char *get_key(SmtkKeysMapper *this, SmtkKeyMode mode, SmtkEvent *event)
 			g_debug("Hide visible key.");
 			return NULL;
 		}
-		main_key = g_malloc0(XKB_KEY_SYM_NAME_LENGTH);
-		xkb_keysym_get_name(
-			xkb_key_sym, main_key, XKB_KEY_SYM_NAME_LENGTH
-		);
+		// Show the character itself instead of its keysym name if it is
+		// a visible character, for example `ś` instead of `sacute`, so
+		// we don't need to add them to the replace tables above.
+		char utf8[8] = { '\0' };
+		if (xkb_keysym_to_utf8(xkb_key_sym, utf8, sizeof(utf8)) > 0 &&
+		    g_unichar_isgraph(g_utf8_get_char_validated(utf8, -1))) {
+			main_key = g_strdup(utf8);
+			g_debug("Get valid UTF-8 char %s.", main_key);
+		} else {
+			main_key = g_malloc0(XKB_KEY_SYM_NAME_LENGTH);
+			xkb_keysym_get_name(
+				xkb_key_sym, main_key, XKB_KEY_SYM_NAME_LENGTH
+			);
+			g_debug("Fallback to key name %s.", main_key);
+		}
 	} else {
 		main_key = g_strdup(event->key_name);
 	}
