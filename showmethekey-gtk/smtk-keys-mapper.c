@@ -364,118 +364,8 @@ static void smtk_keys_mapper_init(SmtkKeysMapper *this)
 	);
 	g_hash_table_insert(
 		this->composed_replace_names,
-		g_strdup("asciitilde"),
-		g_strdup("~")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("grave"), g_strdup("`")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("exclam"), g_strdup("!")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("at"), g_strdup("@")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("numbersign"),
-		g_strdup("#")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("dollar"), g_strdup("$")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("percent"), g_strdup("%")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("asciicircum"),
-		g_strdup("^")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("ampersand"),
-		g_strdup("&")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("asterisk"),
-		g_strdup("*")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("parenleft"),
-		g_strdup("(")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("parenright"),
-		g_strdup(")")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("minus"), g_strdup("-")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("underscore"),
-		g_strdup("_")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("equal"), g_strdup("=")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("plus"), g_strdup("+")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("bracketleft"),
-		g_strdup("[")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("braceleft"),
-		g_strdup("{")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("bracketright"),
-		g_strdup("]")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("braceright"),
-		g_strdup("}")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("backslash"),
-		g_strdup("\\")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("bar"), g_strdup("|")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
 		g_strdup("Caps_Lock"),
 		g_strdup("CapsLock")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("semicolon"),
-		g_strdup(";")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("colon"), g_strdup(":")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("apostrophe"),
-		g_strdup("'")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("quotedbl"),
-		g_strdup("\"")
 	);
 	g_hash_table_insert(
 		this->composed_replace_names,
@@ -486,26 +376,6 @@ static void smtk_keys_mapper_init(SmtkKeysMapper *this)
 		this->composed_replace_names,
 		g_strdup("Escape"),
 		g_strdup("Escape")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("comma"), g_strdup(",")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("less"), g_strdup("<")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("period"), g_strdup(".")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("greater"), g_strdup(">")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names, g_strdup("slash"), g_strdup("/")
-	);
-	g_hash_table_insert(
-		this->composed_replace_names,
-		g_strdup("question"),
-		g_strdup("?")
 	);
 	g_hash_table_insert(
 		this->composed_replace_names,
@@ -615,140 +485,14 @@ static void smtk_keys_mapper_init(SmtkKeysMapper *this)
 	);
 	g_hash_table_insert(
 		this->compact_replace_names,
-		g_strdup("asciitilde"),
-		g_strdup("~")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("grave"), g_strdup("`")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("exclam"), g_strdup("!")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("at"), g_strdup("@")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("numbersign"),
-		g_strdup("#")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("dollar"), g_strdup("$")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("percent"), g_strdup("%")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("asciicircum"),
-		g_strdup("^")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("ampersand"),
-		g_strdup("&")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("asterisk"), g_strdup("*")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("parenleft"),
-		g_strdup("(")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("parenright"),
-		g_strdup(")")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("minus"), g_strdup("-")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("underscore"),
-		g_strdup("_")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("equal"), g_strdup("=")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("plus"), g_strdup("+")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("bracketleft"),
-		g_strdup("[")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("braceleft"),
-		g_strdup("{")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("bracketright"),
-		g_strdup("]")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("braceright"),
-		g_strdup("}")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("backslash"),
-		g_strdup("\\")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("bar"), g_strdup("|")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
 		g_strdup("Caps_Lock"),
 		g_strdup("⇪")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("semicolon"),
-		g_strdup(";")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("colon"), g_strdup(":")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("apostrophe"),
-		g_strdup("'")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names,
-		g_strdup("quotedbl"),
-		g_strdup("\"")
 	);
 	g_hash_table_insert(
 		this->compact_replace_names, g_strdup("Return"), g_strdup("⏎")
 	);
 	g_hash_table_insert(
 		this->compact_replace_names, g_strdup("Escape"), g_strdup("Esc")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("comma"), g_strdup(",")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("less"), g_strdup("<")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("period"), g_strdup(".")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("greater"), g_strdup(">")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("slash"), g_strdup("/")
-	);
-	g_hash_table_insert(
-		this->compact_replace_names, g_strdup("question"), g_strdup("?")
 	);
 	g_hash_table_insert(
 		this->compact_replace_names, g_strdup("space"), g_strdup("⎵")
